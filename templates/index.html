@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mundial 2026</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="hero">
+
+        <h1>⚽ Mundial 2026</h1>
+
+        <p>
+            Últimos resultados
+        </p>
+
+    </div>
+
+    <div class="contenedor">
+
+        {% for partido in partidos %}
+
+        <div class="card">
+
+            <h2>
+                {{ partido.equipo1 }}
+            </h2>
+
+            <div class="resultado">
+                {{ partido.resultado }}
+            </div>
+
+            <h2>
+                {{ partido.equipo2 }}
+            </h2>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</body>
+
+</html>
